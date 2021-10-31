@@ -5,4 +5,4 @@
 
 ### Happy Contributing!!
 
-hacktoberfest21 hacktoberfest-accepted
+`hacktoberfest21` `hacktoberfest-accepted`
